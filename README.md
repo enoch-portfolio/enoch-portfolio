@@ -40,18 +40,23 @@ The report is designed to help users move from high-level KPIs to more detailed 
 ## Dashboard Pages
 
 ### 1. Overview
+<img width="1667" height="987" alt="Adventure P1" src="https://github.com/user-attachments/assets/40540ec0-e6c3-413c-bce4-94886be50637" />
+
 
 Provides a high-level summary of revenue, profit, orders, customers, and returns. Users can filter the report by year, product category, and country.
 
 ### 2. Products
+<img width="1657" height="982" alt="Adventure P2" src="https://github.com/user-attachments/assets/37a05ab6-7a4d-4ad4-a8e4-d0a0e4455a31" />
 
 Examines units sold, average order value, profit margin, revenue by subcategory, and product-level performance.
 
 ### 3. Customers
+<img width="1671" height="992" alt="Adventure P3" src="https://github.com/user-attachments/assets/4fea97e9-2d2c-406f-ba4c-08a56dc08489" />
 
 Explores active customers, revenue per customer, orders per customer, and revenue across age, income, occupation, education, and homeownership segments.
 
 ### 4. Returns
+<img width="1657" height="977" alt="Adventure P4" src="https://github.com/user-attachments/assets/5a41dc9c-c3a8-475c-93d4-b6fcc27c671f" />
 
 Summarizes return count, return rate, returned revenue, and returned units. The page includes monthly trends and breakdowns by category, product, and country.
 
