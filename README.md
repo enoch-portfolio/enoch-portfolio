@@ -14,7 +14,7 @@ Passionate and detail-oriented Data Analyst and Data Scientist. I specialize in 
 ## 📊 Featured Portfolio Projects
 
 Here are some of the key data analysis and business intelligence projects I have built and published:
-### 1. # AdventureWorks Sales Performance Dashboard
+### 1a. # AdventureWorks Sales Performance Dashboard
 
 An interactive Power BI report exploring sales performance, product profitability, customer segments, and product returns using the AdventureWorks sample dataset.
 
@@ -86,11 +86,11 @@ Use the report controls to explore the data:
 - Navigate between Overview, Products, Customers, and Returns.
 - Compare product performance and customer segments.
 - Review return trends and product-level return impact.
+https://github.com/enoch-portfolio/adventureworks-sales-performance-dashboard
 
 
 
-
-### 1. ⚽ FIFA World Cup Analysis: A Century of Glory & The 2026 Era Dashboard
+### 1b. ⚽ FIFA World Cup Analysis: A Century of Glory & The 2026 Era Dashboard
 * **Description:** A 3-page interactive business intelligence solution analyzing FIFA World Cup history (1930-2026), covering all-time scoring performance, 2026 squad composition and club footprint, and penalty shootout psychology.
 * **Tools Used:** Power BI, Power Query, Advanced DAX, Relational Data Modeling, Interactive Slicers.
 * **Key Features & Insights:**
