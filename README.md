@@ -13,8 +13,68 @@ Passionate and detail-oriented Data Analyst and Data Scientist. I specialize in 
 
 ## 📊 Featured Portfolio Projects
 
+### 1.0 E-Commerce Sales Analysis Dashboard
+
+An interactive dashboard for exploring e-commerce sales performance by month, product, and city. It includes filters for region, order status, and customer segment to support more focused analysis.
+
+## Dashboard Preview
+
+![E-Commerce Analysis Dashboard](E-Commerce%20Dashboard%20Image.png)
+
+## Project Overview
+
+This project summarizes key e-commerce sales metrics and highlights patterns across products, locations, and months. The dashboard is designed to make performance easier to review and to help identify areas for further investigation.
+
+## Key Metrics
+
+| Metric | Result |
+|---|---:|
+| Total sales | $6.71M |
+| Total orders | 1,997 |
+| Total quantity sold | 2,958 |
+| Products analyzed | 20 |
+| Average order value | $3.36K |
+| Average discount | 9.9% |
+
+## Key Findings
+
+- **Office Chair** had the highest product sales at **$0.81M**.
+- **Smart Watch** followed at **$0.76M**, and **Study Table** reached **$0.72M**.
+- **Indore** and **Nagpur** had the highest city sales shown, at **$0.39M** each.
+- Monthly sales peaked in **April ($636K)** and **October ($611K)**.
+- **November** had the lowest monthly sales shown, at **$467K**.
+
+## Dashboard Features
+
+- Monthly sales trend
+- Sales comparison by product
+- Sales comparison by city
+- Filters for region, order status, and customer segment
+- KPI cards for sales, orders, quantity, products, average discount, and average order value
+
+## Tools Used
+
+- Power BI, DAX, Data Modelling. Power Query.
+
+
+## Repository Contents
+
+- `E-Commerce Dashboard Image.png` — dashboard preview
+  
+
+## How to Use
+
+1. Clone or download this repository.
+2. Open the dashboard file with the tool used to create it, if included.
+3. Use the filters to explore sales by region, order status, and customer segment.
+
+## Feedback
+
+What product, city, or time period would you investigate next?
+
+
 Here are some of the key data analysis and business intelligence projects I have built and published:
-### 1a. # AdventureWorks Sales Performance Dashboard
+### 2. # AdventureWorks Sales Performance Dashboard
 
 An interactive Power BI report exploring sales performance, product profitability, customer segments, and product returns using the AdventureWorks sample dataset.
 
@@ -95,7 +155,7 @@ https://github.com/enoch-portfolio/adventureworks-sales-performance-dashboard
 
 
 
-### 1b. ⚽ FIFA World Cup Analysis: A Century of Glory & The 2026 Era Dashboard
+### 3. ⚽ FIFA World Cup Analysis: A Century of Glory & The 2026 Era Dashboard
 * **Description:** A 3-page interactive business intelligence solution analyzing FIFA World Cup history (1930-2026), covering all-time scoring performance, 2026 squad composition and club footprint, and penalty shootout psychology.
 * **Tools Used:** Power BI, Power Query, Advanced DAX, Relational Data Modeling, Interactive Slicers.
 * **Key Features & Insights:**
@@ -105,7 +165,7 @@ https://github.com/enoch-portfolio/adventureworks-sales-performance-dashboard
   * **Penalty Shootout Psychology:** Evaluated 352 shootout kicks (69.0% conversion rate and 71 saves), revealing that conversion drops from over 70% on early kicks to 50% on the 6th kick, with Argentina leading in shootout goals scored (22).
   * https://github.com/enoch-portfolio/FIFA-World-Cup-Analysis
 
-### 2. 🌐 Global Commercial Sales & Revenue Analysis Dashboard
+### 4. 🌐 Global Commercial Sales & Revenue Analysis Dashboard
 * **Description:** A multi-page executive business intelligence solution tracking global sales performance, product-customer-channel breakdown, and revenue leakage risks.
 * **Tools Used:** Microsoft Excel, Power Query, Advanced DAX, Relational Data Modeling, Interactive Slicers.
 * **Key Features & Insights:**
@@ -114,7 +174,7 @@ https://github.com/enoch-portfolio/adventureworks-sales-performance-dashboard
   * **Product, Customer & Channel Analysis:** Identified top-performing revenue drivers (such as the 4K Action Camera generating $124,142) and evaluated sales channel contributions across Direct B2B, Retail Partners, Marketplaces, and Online stores.
   * Global Commercial Sales & Revenue Analysis Dashboard (https://github.com/enoch-portfolio/ecommerce-refund-revenue-leakage-analysis)
 
-### 3. 🥤 USA Coca-Cola Retailer Sales Dashboard
+### 5. 🥤 USA Coca-Cola Retailer Sales Dashboard
 * **Description:** A comprehensive commercial sales dashboard analyzing multi-year retail performance, brand distribution, and operating margins across American regions.
 * **Tools Used:** Microsoft Excel, Power Query, DAX Calculated Measures, Pivot Tables & Charts.
 * **Key Features & Insights:**
@@ -123,19 +183,19 @@ https://github.com/enoch-portfolio/adventureworks-sales-performance-dashboard
   * **Margin Trends:** Visualized the correlation between total sales volume and operating margins across quarterly timeframes.
   * USA Coca-Cola Retailer Sales Dashboard (https://github.com/enoch-portfolio/How-Major-Retail-Channels-and-Product-Brands-Drive-Coca-Cola-s-Sales-Growth-Across-     the-US)
  
-### 4. 📞 Call Center Performance Dashboard
+### 5. 📞 Call Center Performance Dashboard
 * **Description:** An interactive analytics solution designed to evaluate customer service efficiency, agent response times, and customer satisfaction metrics.
 * **Tools Used:** Power BI, Power Query, DAX, Advanced Data Modeling
 * **Key Insights:** Highlighted peak call volume hours and tracked individual agent resolution rates to optimize staffing and reduce customer wait times.
 * Call Center Performance Dashboard (https://github.com/enoch-portfolio/Turning-33-000-Call-Center-Interactions-into-Actionable-Strategy)
 
-### 5. 📉 Bank Churn Analytics Dashboard
+### 6. 📉 Bank Churn Analytics Dashboard
 * **Description:** A predictive and descriptive analytics project focused on identifying customer attrition risks in the banking sector.
 * **Tools Used:** Excel (Power Pivot, DAX), Data Cleaning & Exploratory Data Analysis
 * **Key Insights:** Uncovered primary demographic and transactional triggers contributing to account closures, enabling targeted retention strategies.
 * Bank Churn Analytics Dashboard (https://github.com/enoch-portfolio/Decoding-Bank-Customer-Churn-Executive-Report)
 
-### 6. 🛒 Northwind Commercial Sales Dashboard 
+### 7. 🛒 Northwind Commercial Sales Dashboard 
 * **Description:** An end-to-end commercial business intelligence dashboard tracking global sales performance, customer ordering patterns, and product profitability.
 * **Tools Used:** Power BI, Relational Database Modeling, Advanced DAX Measures
 * **Key Insights:** Identified high-margin product categories and top regional revenue streams to guide executive decision-making.
