@@ -19,7 +19,7 @@ An interactive dashboard for exploring e-commerce sales performance by month, pr
 
 ## Dashboard Preview
 
-![E-Commerce Analysis Dashboard](E-Commerce%20Dashboard%20Image.png)
+[![E-Commerce Analysis Dashboard](E-Commerce%20Dashboard%20Image.png)](https://github.com/enoch-portfolio/ecommerce-sales-analysis-dashboard/raw/main/E-Commerce%20Dashboard%20Image.png)
 
 ## Project Overview
 
