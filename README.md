@@ -74,7 +74,7 @@ What product, city, or time period would you investigate next?
 
 
 Here are some of the key data analysis and business intelligence projects I have built and published:
-### 2. # AdventureWorks Sales Performance Dashboard
+### 2.  AdventureWorks Sales Performance Dashboard
 
 An interactive Power BI report exploring sales performance, product profitability, customer segments, and product returns using the AdventureWorks sample dataset.
 
